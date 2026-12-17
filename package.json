@@ -1,0 +1,1 @@
+{"description":"SensiDose listening party server — Cloudflare Worker + Durable Object, one room per party code.","name":"sensidose-live","private":true,"scripts":{"deploy":"wrangler deploy","dev":"wrangler dev","test":"node test/harness.mjs"},"type":"module","version":"1.0.0"}

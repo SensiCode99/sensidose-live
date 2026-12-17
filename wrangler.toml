@@ -1,0 +1,15 @@
+# SensiDose — listening party server (Cloudflare Worker + Durable Object)
+# Deploy: see README.md in this folder.
+name = "sensidose-live"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# One Durable Object per party code — holds the roster, the host seat,
+# and the last known playback state for that party.
+[durable_objects]
+bindings = [{ name = "PARTY_ROOM", class_name = "PartyRoom" }]
+
+# SQLite-backed Durable Objects (required on the Workers Free plan).
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PartyRoom"]
