@@ -13,11 +13,11 @@ known playback state) lives in that object. Empty rooms just idle.
 
 ## Status
 
-**Staged, NOT deployed.** Nothing to do until Rich deploys it (below).
+**Staged, NOT deployed.** Nothing to do until the server is deployed (below).
 Until then the music page's party button should treat the server as
 offline and keep solo mode working.
 
-## Deploy (Rich's PC — same drill as Sea Snake)
+## Deploy
 
 Open PowerShell, go to this folder, and deploy:
 
